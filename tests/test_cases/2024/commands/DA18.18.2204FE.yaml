@@ -1,0 +1,8 @@
+command_id: DA18.18.2204FE
+test_cases:
+- expected_values:
+    PROMASTER_ATF_T_4THGEN: 9
+  response: 18DAF118046204FE31
+- expected_values:
+    PROMASTER_ATF_T_4THGEN: 69
+  response: 18DAF118046204FE6D

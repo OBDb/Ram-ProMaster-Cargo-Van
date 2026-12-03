@@ -1,0 +1,14 @@
+command_id: DA10.10.221955|din=03
+test_cases:
+- expected_values:
+    PROMASTER_BATT_V_ECU_RAW: 3723
+  response: 18DAF110056219550E8B
+- expected_values:
+    PROMASTER_BATT_V_ECU_RAW: 5266
+  response: 18DAF110056219551492
+- expected_values:
+    PROMASTER_BATT_V_ECU_RAW: 5461
+  response: 18DAF110056219551555
+- expected_values:
+    PROMASTER_BATT_V_ECU_RAW: 5604
+  response: 18DAF1100562195515E4
