@@ -1,0 +1,26 @@
+command_id: DA18.18.222102
+test_cases:
+- expected_values:
+    PROMASTER_GEARBOX_RPM: 0
+  response: 18DAF118056221020000
+- expected_values:
+    PROMASTER_GEARBOX_RPM: 487
+  response: 18DAF11805622102079C
+- expected_values:
+    PROMASTER_GEARBOX_RPM: 669
+  response: 18DAF118056221020A74
+- expected_values:
+    PROMASTER_GEARBOX_RPM: 840
+  response: 18DAF118056221020D20
+- expected_values:
+    PROMASTER_GEARBOX_RPM: 942
+  response: 18DAF118056221020EB8
+- expected_values:
+    PROMASTER_GEARBOX_RPM: 1103
+  response: 18DAF11805622102113C
+- expected_values:
+    PROMASTER_GEARBOX_RPM: 1114
+  response: 18DAF118056221021168
+- expected_values:
+    PROMASTER_GEARBOX_RPM: 1371
+  response: 18DAF11805622102156C

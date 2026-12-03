@@ -1,0 +1,14 @@
+command_id: DA10.10.22195B
+test_cases:
+- expected_values:
+    PROMASTER_TURBO_BOOST_ADC: 0
+  response: 18DAF1100562195B0000
+- expected_values:
+    PROMASTER_TURBO_BOOST_ADC: 3.9
+  response: 18DAF1100562195B0027
+- expected_values:
+    PROMASTER_TURBO_BOOST_ADC: 8.9
+  response: 18DAF1100562195B0059
+- expected_values:
+    PROMASTER_TURBO_BOOST_ADC: 13.4
+  response: 18DAF1100562195B0086

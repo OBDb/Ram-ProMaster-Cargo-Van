@@ -1,0 +1,17 @@
+command_id: DB33.01A6
+test_cases:
+- expected_values:
+    ODO: 49533
+  response: 18DAF1100641A600078EE2
+- expected_values:
+    ODO: 49536
+  response: 18DAF1100641A600078F00
+- expected_values:
+    ODO: 49561
+  response: 18DAF1100641A600078FFA
+- expected_values:
+    ODO: 49694
+  response: 18DAF1100641A60007952C
+- expected_values:
+    ODO: 73975
+  response: 18DAF1100641A6000B49A6

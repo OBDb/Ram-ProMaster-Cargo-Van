@@ -1,0 +1,7 @@
+command_id: DAC7.C7.220124
+test_cases:
+- expected_values:
+    PROMASTER_TID_FR: 2290657448
+  response: |-
+    18DAF1C710096201248888A8
+    18DAF1C721A80000248888A8

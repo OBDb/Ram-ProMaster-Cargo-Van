@@ -1,0 +1,11 @@
+command_id: DA18.18.222B1B
+test_cases:
+- expected_values:
+    PROMASTER_WSS_RR_RAW: 0
+  response: 18DAF11805622B1B0000
+- expected_values:
+    PROMASTER_WSS_RR_RAW: 115
+  response: 18DAF11805622B1B0073
+- expected_values:
+    PROMASTER_WSS_RR_RAW: 892
+  response: 18DAF11805622B1B037C

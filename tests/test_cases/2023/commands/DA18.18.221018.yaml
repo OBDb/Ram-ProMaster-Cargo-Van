@@ -1,0 +1,29 @@
+command_id: DA18.18.221018
+test_cases:
+- expected_values:
+    PROMASTER_TCM_TORQUE: -52
+  response: 18DAF1180562101801C0
+- expected_values:
+    PROMASTER_TCM_TORQUE: -36
+  response: 18DAF1180562101801D0
+- expected_values:
+    PROMASTER_TCM_TORQUE: -25
+  response: 18DAF1180562101801DB
+- expected_values:
+    PROMASTER_TCM_TORQUE: -1
+  response: 18DAF1180562101801F3
+- expected_values:
+    PROMASTER_TCM_TORQUE: 1
+  response: 18DAF1180562101801F5
+- expected_values:
+    PROMASTER_TCM_TORQUE: 3
+  response: 18DAF1180562101801F7
+- expected_values:
+    PROMASTER_TCM_TORQUE: 6
+  response: 18DAF1180562101801FA
+- expected_values:
+    PROMASTER_TCM_TORQUE: 7
+  response: 18DAF1180562101801FB
+- expected_values:
+    PROMASTER_TCM_TORQUE: 18
+  response: 18DAF118056210180206

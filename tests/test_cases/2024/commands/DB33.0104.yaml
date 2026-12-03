@@ -1,0 +1,17 @@
+command_id: DB33.0104
+test_cases:
+- expected_values:
+    LOAD_PCT: 36.47059
+  response: |-
+    18DAF1100341045D
+    18DAF1180341045D
+- expected_values:
+    LOAD_PCT: 75.29412
+  response: |-
+    18DAF110034104BF
+    18DAF118034104C0
+- expected_values:
+    LOAD_PCT: 73.33333
+  response: |-
+    18DAF110034104C0
+    18DAF118034104BB
